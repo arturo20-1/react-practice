@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Card } from './components/Card';
+import { CollapsibleCard } from './components/CollapsibleCard';
 import { Modal } from './components/Modal';
 import './App.css';
 
@@ -45,6 +46,7 @@ function App() {
         </p>
       </Card>
 
+
       {/* Caso 3: Modal Compuesto con children */}
       <div style={{ marginTop: '24px' }}>
         <button
@@ -54,6 +56,13 @@ function App() {
           Abrir Modal Compuesto
         </button>
       </div>
+      <CollapsibleCard
+        title="Notificación del Sistema"
+        defaultOpen={false}
+      >
+        <p>Tu actualización de perfil se procesó exitosamente.</p>
+        <small style={{ color: '#9ca3af' }}>Hace 5 minutos</small>
+      </CollapsibleCard>
 
       <Modal
         isOpen={isModalOpen}
@@ -86,7 +95,9 @@ function App() {
           </button>
         </div>
       </Modal>
+      
     </main>
+    
   );
 }
 

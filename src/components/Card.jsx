@@ -18,7 +18,7 @@ export function Card({ title, headerAction, children }) {
 
 const styles = {
     card: {
-        backgroundColor: '#1f2937',
+        backgroundColor: '#211e50',
         border: '1px solid #374151',
         borderRadius: '12px',
         padding: '20px',
